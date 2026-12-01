@@ -28,5 +28,17 @@ namespace Datos
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void GroupBox1Enter(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void BtnAgregarClick(object sender, EventArgs e)
+		{
+		    Productos x=new Productos();
+			x.Show();
+			this.Hide();	
+		}
 	}
 }
