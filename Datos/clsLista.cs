@@ -17,16 +17,16 @@ namespace Datos
 	/// </summary>
 	public partial class clsLista : Form
 	{
-		public clsLista()
+		public string Producto {get; set;}
+		public double Precio {get; set;}
+		public int Clave {get; set;}
+		
+		public clsLista(string producto, double precio, int clave)
 		{
-			//
-			// The InitializeComponent() call is required for Windows Forms designer support.
-			//
-			InitializeComponent();
+			Producto = producto;
+			Precio = precio;
+			Clave = clave;
 			
-			//
-			// TODO: Add constructor code after the InitializeComponent() call.
-			//
 		}
 	}
 }
