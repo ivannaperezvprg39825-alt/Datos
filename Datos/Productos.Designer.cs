@@ -38,13 +38,13 @@ namespace Datos
 		{
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Productos));
 			this.dataGridView1 = new System.Windows.Forms.DataGridView();
+			this.Producto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+			this.Precio = new System.Windows.Forms.DataGridViewTextBoxColumn();
+			this.Clave = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.toolStrip1 = new System.Windows.Forms.ToolStrip();
 			this.tsbAgregar = new System.Windows.Forms.ToolStripButton();
 			this.toolStripButton1 = new System.Windows.Forms.ToolStripButton();
 			this.toolStripButton2 = new System.Windows.Forms.ToolStripButton();
-			this.Producto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-			this.Precio = new System.Windows.Forms.DataGridViewTextBoxColumn();
-			this.Clave = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
 			this.toolStrip1.SuspendLayout();
 			this.SuspendLayout();
@@ -61,6 +61,21 @@ namespace Datos
 			this.dataGridView1.RowTemplate.Height = 28;
 			this.dataGridView1.Size = new System.Drawing.Size(344, 184);
 			this.dataGridView1.TabIndex = 0;
+			// 
+			// Producto
+			// 
+			this.Producto.HeaderText = "Column1";
+			this.Producto.Name = "Producto";
+			// 
+			// Precio
+			// 
+			this.Precio.HeaderText = "Column1";
+			this.Precio.Name = "Precio";
+			// 
+			// Clave
+			// 
+			this.Clave.HeaderText = "Column1";
+			this.Clave.Name = "Clave";
 			// 
 			// toolStrip1
 			// 
@@ -98,25 +113,11 @@ namespace Datos
 			this.toolStripButton2.Size = new System.Drawing.Size(94, 29);
 			this.toolStripButton2.Text = "Eliminar";
 			// 
-			// Producto
-			// 
-			this.Producto.HeaderText = "Column1";
-			this.Producto.Name = "Producto";
-			// 
-			// Precio
-			// 
-			this.Precio.HeaderText = "Column1";
-			this.Precio.Name = "Precio";
-			// 
-			// Clave
-			// 
-			this.Clave.HeaderText = "Column1";
-			this.Clave.Name = "Clave";
-			// 
 			// Productos
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
 			this.ClientSize = new System.Drawing.Size(401, 304);
 			this.Controls.Add(this.toolStrip1);
 			this.Controls.Add(this.dataGridView1);
