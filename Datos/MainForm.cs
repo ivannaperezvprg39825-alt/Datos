@@ -34,5 +34,19 @@ namespace Datos
 		{
 			
 		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			if(txtContraseña.Text == "12345" && txtUsuario.Text == "tu_usuario")
+			{
+				Menu f=new Menu();
+				f.Show();
+				this.Hide();
+			}
+			else
+			{
+				MessageBox.Show("LA CONTRASEÑA Y EL NOMBRE DE USUARIO SON INCORRECTO, INTENTA DE NEUVO");
+			}
+		}
 	}
 }
