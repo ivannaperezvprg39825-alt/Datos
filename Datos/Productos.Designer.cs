@@ -38,13 +38,13 @@ namespace Datos
 		{
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Productos));
 			this.dataGridView1 = new System.Windows.Forms.DataGridView();
-			this.Producto = new System.Windows.Forms.DataGridViewTextBoxColumn();
-			this.Precio = new System.Windows.Forms.DataGridViewTextBoxColumn();
-			this.Clave = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.toolStrip1 = new System.Windows.Forms.ToolStrip();
 			this.tsbAgregar = new System.Windows.Forms.ToolStripButton();
 			this.toolStripButton1 = new System.Windows.Forms.ToolStripButton();
 			this.toolStripButton2 = new System.Windows.Forms.ToolStripButton();
+			this.Producto = new System.Windows.Forms.DataGridViewTextBoxColumn();
+			this.Precio = new System.Windows.Forms.DataGridViewTextBoxColumn();
+			this.Clave = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
 			this.toolStrip1.SuspendLayout();
 			this.SuspendLayout();
@@ -62,21 +62,6 @@ namespace Datos
 			this.dataGridView1.Size = new System.Drawing.Size(344, 184);
 			this.dataGridView1.TabIndex = 0;
 			// 
-			// Producto
-			// 
-			this.Producto.HeaderText = "Column1";
-			this.Producto.Name = "Producto";
-			// 
-			// Precio
-			// 
-			this.Precio.HeaderText = "Column1";
-			this.Precio.Name = "Precio";
-			// 
-			// Clave
-			// 
-			this.Clave.HeaderText = "Column1";
-			this.Clave.Name = "Clave";
-			// 
 			// toolStrip1
 			// 
 			this.toolStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -85,7 +70,7 @@ namespace Datos
 									this.toolStripButton2});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(401, 32);
+			this.toolStrip1.Size = new System.Drawing.Size(405, 32);
 			this.toolStrip1.TabIndex = 1;
 			this.toolStrip1.Text = "toolStrip1";
 			// 
@@ -96,6 +81,7 @@ namespace Datos
 			this.tsbAgregar.Name = "tsbAgregar";
 			this.tsbAgregar.Size = new System.Drawing.Size(96, 29);
 			this.tsbAgregar.Text = "Agregar";
+			this.tsbAgregar.Click += new System.EventHandler(this.TsbAgregarClick);
 			// 
 			// toolStripButton1
 			// 
@@ -113,12 +99,27 @@ namespace Datos
 			this.toolStripButton2.Size = new System.Drawing.Size(94, 29);
 			this.toolStripButton2.Text = "Eliminar";
 			// 
+			// Producto
+			// 
+			this.Producto.HeaderText = "Producto";
+			this.Producto.Name = "Producto";
+			// 
+			// Precio
+			// 
+			this.Precio.HeaderText = "Precio";
+			this.Precio.Name = "Precio";
+			// 
+			// Clave
+			// 
+			this.Clave.HeaderText = "Clave";
+			this.Clave.Name = "Clave";
+			// 
 			// Productos
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-			this.ClientSize = new System.Drawing.Size(401, 304);
+			this.ClientSize = new System.Drawing.Size(405, 302);
 			this.Controls.Add(this.toolStrip1);
 			this.Controls.Add(this.dataGridView1);
 			this.Name = "Productos";
